@@ -1,4 +1,4 @@
 import axios from 'axios'
-axios.defaults.baseURL = 'https://test.edu-devosoft.uz/questy/api'
+axios.defaults.baseURL = 'https://api.usderp.uz/questy/api'
 
 export default axios

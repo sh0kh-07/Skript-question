@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const BASE_URL = "https://test.edu-devosoft.uz/questy";
+export const BASE_URL = "https://api.usderp.uz/questy";
 
 export const $api = axios.create({
     baseURL: `${BASE_URL}/api`,
